@@ -1,0 +1,22 @@
+pour sensor sonde 
+port : 
+S --> G34
+G -> - (MH-SENSOR-SERES) 
+V -> + (MH-SENSOR-SERES) 
+
+pour MH-SENSOR-SERES :
+A0 -> G23 (ESP32)
+GND -> GND (ESP32)
+VCC -> 3V3 (ESP32)
+
+
+Pour Pomp :
++ -> NO (HW-482)
+- -> - (Batries) 
+
+HW-482 : 
+COM -> + (Batraie )
+- -> GND (ESP32)
++ -> 5V (ESP32)
+S -> G26 (ESP32)
+
